@@ -6,7 +6,6 @@ Placeholder skeleton while loading.
 
 - Category：Feedback
 - Since：0.1.0
-- Docs：[skeleton](../../../docs/en/components/skeleton.md)
 
 ## Install
 
@@ -36,12 +35,12 @@ import { USkeleton } from '@uilo/kit-skeleton';
 
 ### Props
 
-| Prop        | Type      | Default  | Description         |
-| ----------- | --------- | -------- | ------------------- |
-| `rows?`     | `number`  | `3`      | Row count.          |
-| `animated?` | `boolean` | `true`   | Whether shimmering. |
-| `width?`    | `string`  | `'100%'` | Row width.          |
-| `height?`   | `string`  | `'12px'` | Row height.         |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `rows?` | `number` | `3` | Row count. |
+| `animated?` | `boolean` | `true` | Whether shimmering. |
+| `width?` | `string` | `'100%'` | Row width. |
+| `height?` | `string` | `'12px'` | Row height. |
 
 ## Examples
 
