@@ -1,0 +1,9 @@
+{
+  "meta.title": "Skeleton",
+  "meta.description": "Placeholder skeleton while loading.",
+  "props.rows": "Row count.",
+  "props.animated": "Whether shimmering.",
+  "props.width": "Row width.",
+  "props.height": "Row height.",
+  "examples.BasicDemo": "Basic usage"
+}
