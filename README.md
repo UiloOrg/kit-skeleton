@@ -35,12 +35,12 @@ import { USkeleton } from '@uilo/kit-skeleton';
 
 ### 属性
 
-| 属性 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `rows?` | `number` | `3` | 行数。 |
-| `animated?` | `boolean` | `true` | 是否播放扫光动效。 |
-| `width?` | `string` | `'100%'` | 每行宽度。 |
-| `height?` | `string` | `'12px'` | 每行高度。 |
+| 属性        | 类型      | 默认值   | 说明               |
+| ----------- | --------- | -------- | ------------------ |
+| `rows?`     | `number`  | `3`      | 行数。             |
+| `animated?` | `boolean` | `true`   | 是否播放扫光动效。 |
+| `width?`    | `string`  | `'100%'` | 每行宽度。         |
+| `height?`   | `string`  | `'12px'` | 每行高度。         |
 
 ## 示例
 

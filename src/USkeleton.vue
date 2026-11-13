@@ -28,12 +28,7 @@ withDefaults(defineProps<Props>(), {
 }
 
 .u-skeleton.is-animated .u-skeleton__row {
-  background: linear-gradient(
-    90deg,
-    var(--uilo-color-bg-accent) 25%,
-    var(--uilo-color-bg-subtle) 50%,
-    var(--uilo-color-bg-accent) 75%
-  );
+  background-image: var(--uilo-gradient-shimmer);
   background-size: 200% 100%;
   animation: u-skeleton-shimmer var(--uilo-duration-slow) linear infinite;
 }
