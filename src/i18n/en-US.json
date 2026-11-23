@@ -1,9 +1,13 @@
 {
   "meta.title": "Skeleton",
-  "meta.description": "Placeholder skeleton while loading.",
+  "meta.description": "Placeholder skeleton while loading. Use the `@uilo/cli-skeleton` CLI plugin to generate shapes from a real page.",
   "props.rows": "Row count.",
   "props.animated": "Whether shimmering.",
   "props.width": "Row width.",
   "props.height": "Row height.",
-  "examples.BasicDemo": "Basic usage"
+  "props.fullscreen": "Whether shape mode uses the viewport height (100vh) and clips overflow.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Static skeleton",
+  "examples.PageDemo": "Article page skeleton",
+  "examples.ShapesDemo": "Generated shapes"
 }

@@ -9,6 +9,42 @@ describe('USkeleton', () => {
     expect(wrapper.findAll('.u-skeleton__row')).toHaveLength(4);
   });
 
+  it('按 shapes 渲染矩形、圆形与文本行', () => {
+    const wrapper = mount(USkeleton, {
+      props: {
+        shapes: [
+          { type: 'rect', x: 0, y: 0, width: 100, height: 20, radius: 4 },
+          { type: 'circle', x: 110, y: 0, width: 32, height: 32 },
+          { type: 'text', x: 0, y: 40, width: 200, height: 40, rows: 3, gap: 4 },
+        ],
+      },
+    });
+    expect(wrapper.findAll('.u-skeleton__row')).toHaveLength(0);
+    expect(wrapper.findAll('.u-skeleton__shape')).toHaveLength(2);
+    expect(wrapper.findAll('.u-skeleton__lines')).toHaveLength(1);
+    expect(wrapper.findAll('.u-skeleton__line')).toHaveLength(3);
+    expect(wrapper.find('.u-skeleton__shape').attributes('style')).toContain('left: 0px');
+    expect(wrapper.find('.u-skeleton__shape--circle').attributes('style')).toContain(
+      'border-radius: 50%',
+    );
+    expect(wrapper.attributes('style')).toContain('height: 100vh');
+    expect(wrapper.classes()).toContain('is-fullscreen');
+  });
+
+  it('关闭 fullscreen 时按形状内容高度渲染', () => {
+    const wrapper = mount(USkeleton, {
+      props: {
+        fullscreen: false,
+        shapes: [
+          { type: 'rect', x: 0, y: 0, width: 100, height: 20, radius: 4 },
+          { type: 'circle', x: 110, y: 0, width: 32, height: 32 },
+        ],
+      },
+    });
+    expect(wrapper.attributes('style')).toContain('height: 32px');
+    expect(wrapper.classes()).not.toContain('is-fullscreen');
+  });
+
   it('对辅助技术隐藏', () => {
     const wrapper = mount(USkeleton);
     expect(wrapper.attributes('aria-hidden')).toBe('true');
