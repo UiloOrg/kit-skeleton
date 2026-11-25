@@ -1,4 +1,6 @@
 {
+  "meta.title": "骨架屏",
+  "meta.description": "加载中的占位骨架。推荐使用 CLI 插件 `@uilo/cli-skeleton` 从真实页面生成形状。",
   "examples.FeaturesDemo": "静态骨架屏",
   "examples.PageDemo": "文章页骨架屏",
   "examples.ShapesDemo": "形状构建"

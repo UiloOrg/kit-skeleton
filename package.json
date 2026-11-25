@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-skeleton",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Uilo base-vue 骨架屏组件",
   "type": "module",
   "main": "./dist/index.js",
@@ -74,7 +74,9 @@
       "FeaturesDemo",
       "ShapesDemo",
       "PageDemo"
-    ]
+    ],
+    "name": "USkeleton",
+    "since": "0.1.0"
   },
   "repository": {
     "type": "git",
