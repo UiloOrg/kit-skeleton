@@ -1,24 +1,54 @@
 <script lang="ts">
-/** 骨架形状类型。 */
+/**
+ * 骨架形状类型。
+ * @en Skeleton shape type.
+ */
 export type SkeletonShapeType = 'rect' | 'circle' | 'text';
 
-/** 基于真实 DOM 抽象出的骨架形状（坐标相对骨架容器）。 */
+/**
+ * 基于真实 DOM 抽象出的骨架形状（坐标相对骨架容器）。
+ * @en Skeleton shape abstracted from real DOM (coordinates relative to the skeleton container).
+ */
 export interface SkeletonShape {
-  /** 形状类型。 */
+  /**
+   * 形状类型。
+   * @en Shape type.
+   */
   type: SkeletonShapeType;
-  /** 相对容器的左边距。 */
+  /**
+   * 相对容器的左边距。
+   * @en Offset from the container's left edge.
+   */
   x: number;
-  /** 相对容器的上边距。 */
+  /**
+   * 相对容器的上边距。
+   * @en Offset from the container's top edge.
+   */
   y: number;
-  /** 宽度。 */
+  /**
+   * 宽度。
+   * @en Width.
+   */
   width: number;
-  /** 高度。 */
+  /**
+   * 高度。
+   * @en Height.
+   */
   height: number;
-  /** 圆角；`circle` 忽略该值。 */
+  /**
+   * 圆角；`circle` 忽略该值。
+   * @en Corner radius; ignored when `circle`.
+   */
   radius?: number;
-  /** 文本行数；仅 `text` 使用。 */
+  /**
+   * 文本行数；仅 `text` 使用。
+   * @en Number of text lines; only used by `text`.
+   */
   rows?: number;
-  /** 文本行间距；仅 `text` 使用。 */
+  /**
+   * 文本行间距；仅 `text` 使用。
+   * @en Text line gap; only used by `text`.
+   */
   gap?: number;
 }
 
