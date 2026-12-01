@@ -3,5 +3,5 @@ import { USkeleton } from '@uilo/kit-skeleton';
 </script>
 
 <template>
-  <USkeleton :rows="2" :animated="false" width="80%" height="16px" />
+  <USkeleton :rows="2" :animated="false" :width="640" :height="16" />
 </template>

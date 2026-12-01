@@ -45,7 +45,7 @@ import { USkeleton } from '@uilo/kit-skeleton';
 </script>
 
 <template>
-  <USkeleton :rows="2" :animated="false" width="80%" height="16px" />
+  <USkeleton :rows="2" :animated="false" :width="640" :height="16" />
 </template>
 ```
 
@@ -1116,14 +1116,14 @@ const pageShapes: SkeletonShape[] = [
 
 ### 属性
 
-| 属性          | 类型              | 默认值      | 说明                                                |
-| ------------- | ----------------- | ----------- | --------------------------------------------------- |
-| `rows?`       | `number`          | `3`         | 行数；未提供 `shapes` 时生效。                      |
-| `animated?`   | `boolean`         | `true`      | 是否播放扫光动效。                                  |
-| `width?`      | `string`          | `'100%'`    | 每行宽度；未提供 `shapes` 时生效。                  |
-| `height?`     | `string`          | `'12px'`    | 每行高度；未提供 `shapes` 时生效。                  |
-| `shapes?`     | `SkeletonShape[]` | `undefined` | 形状列表；提供时按绝对定位渲染。                    |
-| `fullscreen?` | `boolean`         | `true`      | 形状模式是否按视口高度（100vh）渲染并裁剪超出内容。 |
+| 属性          | 类型               | 默认值      | 说明                                                |
+| ------------- | ------------------ | ----------- | --------------------------------------------------- |
+| `rows?`       | `number`           | `3`         | 行数；未提供 `shapes` 时生效。                      |
+| `animated?`   | `boolean`          | `true`      | 是否播放扫光动效。                                  |
+| `width?`      | `string \| number` | `'100%'`    | 每行宽度；未提供 `shapes` 时生效。                  |
+| `height?`     | `string \| number` | `'12px'`    | 每行高度；未提供 `shapes` 时生效。                  |
+| `shapes?`     | `SkeletonShape[]`  | `undefined` | 形状列表；提供时按绝对定位渲染。                    |
+| `fullscreen?` | `boolean`          | `true`      | 形状模式是否按视口高度（100vh）渲染并裁剪超出内容。 |
 
 ### 类型定义
 

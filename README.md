@@ -45,7 +45,7 @@ import { USkeleton } from '@uilo/kit-skeleton';
 </script>
 
 <template>
-  <USkeleton :rows="2" :animated="false" width="80%" height="16px" />
+  <USkeleton :rows="2" :animated="false" :width="640" :height="16" />
 </template>
 ```
 
@@ -1128,14 +1128,14 @@ const pageShapes: SkeletonShape[] = [
 
 ### Props
 
-| Prop          | Type              | Default     | Description                                                             |
-| ------------- | ----------------- | ----------- | ----------------------------------------------------------------------- |
-| `rows?`       | `number`          | `3`         | Row count.                                                              |
-| `animated?`   | `boolean`         | `true`      | Whether shimmering.                                                     |
-| `width?`      | `string`          | `'100%'`    | Row width.                                                              |
-| `height?`     | `string`          | `'12px'`    | Row height.                                                             |
-| `shapes?`     | `SkeletonShape[]` | `undefined` | —                                                                       |
-| `fullscreen?` | `boolean`         | `true`      | Whether shape mode uses the viewport height (100vh) and clips overflow. |
+| Prop          | Type               | Default     | Description                                                             |
+| ------------- | ------------------ | ----------- | ----------------------------------------------------------------------- |
+| `rows?`       | `number`           | `3`         | Row count when shapes is omitted.                                       |
+| `animated?`   | `boolean`          | `true`      | Whether shimmering.                                                     |
+| `width?`      | `string \| number` | `'100%'`    | Row width; numbers are treated as pixels.                               |
+| `height?`     | `string \| number` | `'12px'`    | Row height; numbers are treated as pixels.                              |
+| `shapes?`     | `SkeletonShape[]`  | `undefined` | Shape list rendered with absolute positioning.                          |
+| `fullscreen?` | `boolean`          | `true`      | Whether shape mode uses the viewport height (100vh) and clips overflow. |
 
 ### Type definitions
 

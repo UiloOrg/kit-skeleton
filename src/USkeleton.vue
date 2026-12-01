@@ -67,13 +67,15 @@ export interface Props {
   /**
    * 每行宽度；未提供 `shapes` 时生效。
    * @default '100%'
+   * @en Row width when `shapes` is omitted.
    */
-  width?: string;
+  width?: string | number;
   /**
    * 每行高度；未提供 `shapes` 时生效。
    * @default '12px'
+   * @en Row height when `shapes` is omitted.
    */
-  height?: string;
+  height?: string | number;
   /**
    * 形状列表；提供时按绝对定位渲染。
    * @default undefined
@@ -128,6 +130,14 @@ const lineStyle = (shape: SkeletonShape, index: number): Record<string, string> 
     width: index === rows - 1 && rows > 1 ? '60%' : '100%',
   };
 };
+
+const linesStyle = (shape: SkeletonShape): Record<string, string> => ({
+  ...shapeStyle(shape),
+  gap: `${shape.gap ?? 0}px`,
+});
+
+const toSize = (value: string | number): string =>
+  typeof value === 'number' ? `${value}px` : value;
 </script>
 
 <template>
@@ -146,7 +156,7 @@ const lineStyle = (shape: SkeletonShape, index: number): Record<string, string> 
         <div
           v-if="shape.type === 'text' && lineRows(shape) > 1"
           class="u-skeleton__lines"
-          :style="shapeStyle(shape)"
+          :style="linesStyle(shape)"
         >
           <span
             v-for="row in lineRows(shape)"
@@ -164,7 +174,12 @@ const lineStyle = (shape: SkeletonShape, index: number): Record<string, string> 
       </template>
     </template>
     <template v-else>
-      <div v-for="row in rows" :key="row" class="u-skeleton__row" :style="{ width, height }" />
+      <div
+        v-for="row in rows"
+        :key="row"
+        class="u-skeleton__row"
+        :style="{ width: toSize(width), height: toSize(height) }"
+      />
     </template>
   </div>
 </template>

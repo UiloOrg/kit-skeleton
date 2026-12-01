@@ -1,6 +1,13 @@
 {
   "meta.title": "骨架屏",
   "meta.description": "加载中的占位骨架。推荐使用 CLI 插件 `@uilo/cli-skeleton` 从真实页面生成形状。",
+  "props.rows": "行数；未提供 shapes 时生效。",
+  "props.animated": "是否播放扫光动效。",
+  "props.width": "每行宽度；数字按像素处理。",
+  "props.height": "每行高度；数字按像素处理。",
+  "props.shapes": "形状列表；提供时按绝对定位渲染。",
+  "props.fullscreen": "形状模式是否按视口高度（100vh）渲染并裁剪超出内容。",
+  "examples.BasicDemo": "基础用法",
   "examples.FeaturesDemo": "静态骨架屏",
   "examples.PageDemo": "文章页骨架屏",
   "examples.ShapesDemo": "形状构建"
