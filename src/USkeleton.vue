@@ -90,15 +90,17 @@ export interface Props {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   rows: 3,
   animated: true,
   width: '100%',
   height: '12px',
   fullscreen: true,
 });
+const props = useComponentProps('USkeleton', rawProps);
 
 const hasShapes = computed(() => (props.shapes?.length ?? 0) > 0);
 
