@@ -59,7 +59,7 @@ const shapes: SkeletonShape[] = [
   { type: 'circle', x: 0, y: 0, width: 48, height: 48 },
   { type: 'text', x: 64, y: 6, width: 180, height: 18 },
   { type: 'text', x: 64, y: 32, width: 120, height: 12 },
-  { type: 'rect', x: 0, y: 64, width: 280, height: 96, radius: 8 },
+  { type: 'rect', x: 0, y: 64, width: 240, height: 96, radius: 8 },
 ];
 </script>
 
@@ -543,7 +543,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-demo__stage,
 .page-demo__source {
-  width: 580px;
+  width: min(100%, 580px);
 }
 
 .page-demo__summary {
@@ -558,7 +558,7 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-demo__viewport {
-  width: 580px;
+  width: min(100%, 580px);
   margin-top: var(--uilo-space-3);
 }
 
@@ -728,6 +728,12 @@ const pageShapes: SkeletonShape[] = [
   grid-template-columns: minmax(0, 1fr) 180px;
   gap: var(--uilo-space-4);
   margin-top: var(--uilo-space-6);
+}
+
+@media (width < 640px) {
+  .page-source__columns {
+    grid-template-columns: 1fr;
+  }
 }
 
 .page-source__article {
@@ -1116,14 +1122,14 @@ const pageShapes: SkeletonShape[] = [
 
 ### 属性
 
-| 属性          | 类型               | 默认值      | 说明                                                |
-| ------------- | ------------------ | ----------- | --------------------------------------------------- |
-| `rows?`       | `number`           | `3`         | 行数；未提供 `shapes` 时生效。                      |
-| `animated?`   | `boolean`          | `true`      | 是否播放扫光动效。                                  |
-| `width?`      | `string \| number` | `'100%'`    | 每行宽度；未提供 `shapes` 时生效。                  |
-| `height?`     | `string \| number` | `'12px'`    | 每行高度；未提供 `shapes` 时生效。                  |
-| `shapes?`     | `SkeletonShape[]`  | `undefined` | 形状列表；提供时按绝对定位渲染。                    |
-| `fullscreen?` | `boolean`          | `true`      | 形状模式是否按视口高度（100vh）渲染并裁剪超出内容。 |
+| 属性          | 类型               | 默认值                  | 说明                                                |
+| ------------- | ------------------ | ----------------------- | --------------------------------------------------- |
+| `rows?`       | `number`           | `3`                     | 行数；未提供 `shapes` 时生效。                      |
+| `animated?`   | `boolean`          | `true`                  | 是否播放扫光动效。                                  |
+| `width?`      | `string \| number` | `'100%'`                | 每行宽度；未提供 `shapes` 时生效。                  |
+| `height?`     | `string \| number` | `'var(--uilo-size-12)'` | 每行高度；未提供 `shapes` 时生效。                  |
+| `shapes?`     | `SkeletonShape[]`  | `undefined`             | 形状列表；提供时按绝对定位渲染。                    |
+| `fullscreen?` | `boolean`          | `true`                  | 形状模式是否按视口高度（100vh）渲染并裁剪超出内容。 |
 
 ### 类型定义
 

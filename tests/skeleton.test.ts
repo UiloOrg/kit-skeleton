@@ -12,8 +12,8 @@ describe('USkeleton', () => {
   it('数值宽高转换为像素', () => {
     const wrapper = mount(USkeleton, { props: { rows: 1, width: 120, height: 18 } });
     const row = wrapper.find('.u-skeleton__row');
-    expect(row.attributes('style')).toContain('width: 120px');
-    expect(row.attributes('style')).toContain('height: 18px');
+    expect(row.attributes('style')).toContain('width: calc(120 * var(--uilo-unit))');
+    expect(row.attributes('style')).toContain('height: calc(18 * var(--uilo-unit))');
   });
 
   it('按 shapes 渲染矩形、圆形与文本行', () => {
@@ -30,8 +30,12 @@ describe('USkeleton', () => {
     expect(wrapper.findAll('.u-skeleton__shape')).toHaveLength(2);
     expect(wrapper.findAll('.u-skeleton__lines')).toHaveLength(1);
     expect(wrapper.findAll('.u-skeleton__line')).toHaveLength(3);
-    expect(wrapper.find('.u-skeleton__lines').attributes('style')).toContain('gap: 4px');
-    expect(wrapper.find('.u-skeleton__shape').attributes('style')).toContain('left: 0px');
+    expect(wrapper.find('.u-skeleton__lines').attributes('style')).toContain(
+      'gap: calc(4 * var(--uilo-unit))',
+    );
+    expect(wrapper.find('.u-skeleton__shape').attributes('style')).toContain(
+      'left: calc(0 * var(--uilo-unit))',
+    );
     expect(wrapper.find('.u-skeleton__shape--circle').attributes('style')).toContain(
       'border-radius: 50%',
     );
@@ -49,7 +53,7 @@ describe('USkeleton', () => {
         ],
       },
     });
-    expect(wrapper.attributes('style')).toContain('height: 32px');
+    expect(wrapper.attributes('style')).toContain('height: calc(32 * var(--uilo-unit))');
     expect(wrapper.classes()).not.toContain('is-fullscreen');
   });
 

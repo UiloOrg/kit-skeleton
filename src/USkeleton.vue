@@ -97,7 +97,7 @@ const rawProps = withDefaults(defineProps<Props>(), {
   rows: 3,
   animated: true,
   width: '100%',
-  height: '12px',
+  height: 'var(--uilo-size-12)',
   fullscreen: true,
 });
 const props = useComponentProps('USkeleton', rawProps);
@@ -108,18 +108,20 @@ const shapesHeight = computed(() =>
   (props.shapes ?? []).reduce((max, shape) => Math.max(max, shape.y + shape.height), 0),
 );
 
+const design = (value: number): string => `calc(${value} * var(--uilo-unit))`;
+
 const rootStyle = computed(() => {
   if (!hasShapes.value) return undefined;
-  return props.fullscreen ? { height: '100vh' } : { height: `${shapesHeight.value}px` };
+  return props.fullscreen ? { height: '100vh' } : { height: design(shapesHeight.value) };
 });
 
 const shapeStyle = (shape: SkeletonShape): Record<string, string> => ({
-  left: `${shape.x}px`,
-  top: `${shape.y}px`,
-  width: `${shape.width}px`,
-  height: `${shape.height}px`,
+  left: design(shape.x),
+  top: design(shape.y),
+  width: design(shape.width),
+  height: design(shape.height),
   borderRadius:
-    shape.type === 'circle' ? '50%' : shape.radius ? `${shape.radius}px` : 'var(--uilo-radius-sm)',
+    shape.type === 'circle' ? '50%' : shape.radius ? design(shape.radius) : 'var(--uilo-radius-sm)',
 });
 
 const lineRows = (shape: SkeletonShape): number => Math.max(1, shape.rows ?? 1);
@@ -128,18 +130,18 @@ const lineStyle = (shape: SkeletonShape, index: number): Record<string, string> 
   const rows = lineRows(shape);
   const gap = shape.gap ?? 0;
   return {
-    height: `${Math.max(1, (shape.height - gap * (rows - 1)) / rows)}px`,
+    height: design(Math.max(1, (shape.height - gap * (rows - 1)) / rows)),
     width: index === rows - 1 && rows > 1 ? '60%' : '100%',
   };
 };
 
 const linesStyle = (shape: SkeletonShape): Record<string, string> => ({
   ...shapeStyle(shape),
-  gap: `${shape.gap ?? 0}px`,
+  gap: design(shape.gap ?? 0),
 });
 
 const toSize = (value: string | number): string =>
-  typeof value === 'number' ? `${value}px` : value;
+  typeof value === 'number' ? design(value) : value;
 </script>
 
 <template>

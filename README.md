@@ -59,7 +59,7 @@ const shapes: SkeletonShape[] = [
   { type: 'circle', x: 0, y: 0, width: 48, height: 48 },
   { type: 'text', x: 64, y: 6, width: 180, height: 18 },
   { type: 'text', x: 64, y: 32, width: 120, height: 12 },
-  { type: 'rect', x: 0, y: 64, width: 280, height: 96, radius: 8 },
+  { type: 'rect', x: 0, y: 64, width: 240, height: 96, radius: 8 },
 ];
 </script>
 
@@ -555,7 +555,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-demo__stage,
 .page-demo__source {
-  width: 580px;
+  width: min(100%, 580px);
 }
 
 .page-demo__summary {
@@ -570,7 +570,7 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-demo__viewport {
-  width: 580px;
+  width: min(100%, 580px);
   margin-top: var(--uilo-space-3);
 }
 
@@ -740,6 +740,12 @@ const pageShapes: SkeletonShape[] = [
   grid-template-columns: minmax(0, 1fr) 180px;
   gap: var(--uilo-space-4);
   margin-top: var(--uilo-space-6);
+}
+
+@media (width < 640px) {
+  .page-source__columns {
+    grid-template-columns: 1fr;
+  }
 }
 
 .page-source__article {
@@ -1128,14 +1134,14 @@ const pageShapes: SkeletonShape[] = [
 
 ### Props
 
-| Prop          | Type               | Default     | Description                                                             |
-| ------------- | ------------------ | ----------- | ----------------------------------------------------------------------- |
-| `rows?`       | `number`           | `3`         | Row count when shapes is omitted.                                       |
-| `animated?`   | `boolean`          | `true`      | Whether shimmering.                                                     |
-| `width?`      | `string \| number` | `'100%'`    | Row width; numbers are treated as pixels.                               |
-| `height?`     | `string \| number` | `'12px'`    | Row height; numbers are treated as pixels.                              |
-| `shapes?`     | `SkeletonShape[]`  | `undefined` | Shape list rendered with absolute positioning.                          |
-| `fullscreen?` | `boolean`          | `true`      | Whether shape mode uses the viewport height (100vh) and clips overflow. |
+| Prop          | Type               | Default                 | Description                                                             |
+| ------------- | ------------------ | ----------------------- | ----------------------------------------------------------------------- |
+| `rows?`       | `number`           | `3`                     | Row count when shapes is omitted.                                       |
+| `animated?`   | `boolean`          | `true`                  | Whether shimmering.                                                     |
+| `width?`      | `string \| number` | `'100%'`                | Row width; numbers are treated as pixels.                               |
+| `height?`     | `string \| number` | `'var(--uilo-size-12)'` | Row height; numbers are treated as pixels.                              |
+| `shapes?`     | `SkeletonShape[]`  | `undefined`             | Shape list rendered with absolute positioning.                          |
+| `fullscreen?` | `boolean`          | `true`                  | Whether shape mode uses the viewport height (100vh) and clips overflow. |
 
 ### Type definitions
 
