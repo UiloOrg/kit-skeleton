@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # USkeleton Skeleton
 
 English | [简体中文](https://github.com/UiloOrg/kit-skeleton/blob/main/README.zh-CN.md)
@@ -508,8 +515,8 @@ const pageShapes: SkeletonShape[] = [
   gap: var(--uilo-space-2);
   margin: 0;
   padding: var(--uilo-space-3) var(--uilo-space-4);
-  border: 1px solid var(--uilo-color-border-subtle);
-  border-left: 3px solid var(--uilo-color-action-primary);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
+  border-left: var(--uilo-size-3) solid var(--uilo-color-action-primary);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-action-subtle);
   color: var(--uilo-color-text-primary);
@@ -555,13 +562,13 @@ const pageShapes: SkeletonShape[] = [
 
 .page-demo__stage,
 .page-demo__source {
-  width: min(100%, 580px);
+  width: min(100%, calc(580 * var(--uilo-unit)));
 }
 
 .page-demo__summary {
   width: fit-content;
   padding: var(--uilo-space-2) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-default);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-surface);
   color: var(--uilo-color-text-secondary);
@@ -570,13 +577,13 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-demo__viewport {
-  width: min(100%, 580px);
+  width: min(100%, calc(580 * var(--uilo-unit)));
   margin-top: var(--uilo-space-3);
 }
 
 .page-source {
   padding: var(--uilo-space-4);
-  border: 1px solid var(--uilo-color-border-subtle);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
   border-radius: var(--uilo-radius-lg);
   background: var(--uilo-color-bg-surface);
   color: var(--uilo-color-text-primary);
@@ -607,7 +614,7 @@ const pageShapes: SkeletonShape[] = [
   align-items: center;
   gap: var(--uilo-space-4);
   padding-bottom: var(--uilo-space-3);
-  border-bottom: 1px solid var(--uilo-color-border-subtle);
+  border-bottom: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
 }
 
 .page-source__brand {
@@ -619,8 +626,8 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__logo {
   display: inline-flex;
-  width: 28px;
-  height: 28px;
+  width: var(--uilo-size-28);
+  height: var(--uilo-size-28);
   align-items: center;
   justify-content: center;
   border-radius: var(--uilo-radius-md);
@@ -643,7 +650,7 @@ const pageShapes: SkeletonShape[] = [
 .page-source__subscribe {
   margin-left: auto;
   padding: var(--uilo-space-1) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-default);
   border-radius: var(--uilo-radius-full);
   background: var(--uilo-color-bg-subtle);
   color: var(--uilo-color-text-primary);
@@ -675,7 +682,7 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-source__hero h1 {
-  max-width: 420px;
+  max-width: var(--uilo-size-420);
   font-size: var(--uilo-font-size-24);
   line-height: var(--uilo-line-height-tight);
 }
@@ -692,8 +699,8 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-source__avatar {
-  width: 36px;
-  height: 36px;
+  width: calc(36 * var(--uilo-unit));
+  height: calc(36 * var(--uilo-unit));
   border-radius: var(--uilo-radius-full);
 }
 
@@ -720,7 +727,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__meta-actions button {
   padding: var(--uilo-space-1) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-default);
   border-radius: var(--uilo-radius-full);
   background: var(--uilo-color-bg-surface);
   color: var(--uilo-color-text-secondary);
@@ -730,14 +737,14 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__cover {
   width: 100%;
-  height: 220px;
+  height: var(--uilo-size-220);
   border-radius: var(--uilo-radius-lg);
   object-fit: cover;
 }
 
 .page-source__columns {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 180px;
+  grid-template-columns: minmax(0, 1fr) calc(180 * var(--uilo-unit));
   gap: var(--uilo-space-4);
   margin-top: var(--uilo-space-6);
 }
@@ -778,7 +785,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source blockquote {
   padding: var(--uilo-space-3);
-  border-left: 3px solid var(--uilo-color-action-primary);
+  border-left: var(--uilo-size-3) solid var(--uilo-color-action-primary);
   border-radius: var(--uilo-radius-sm);
   background: var(--uilo-color-bg-subtle);
   color: var(--uilo-color-text-secondary);
@@ -792,7 +799,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__figure img {
   width: 100%;
-  height: 180px;
+  height: calc(180 * var(--uilo-unit));
   border-radius: var(--uilo-radius-md);
   object-fit: cover;
 }
@@ -805,7 +812,7 @@ const pageShapes: SkeletonShape[] = [
 .page-source__code {
   padding: var(--uilo-space-3);
   overflow: auto;
-  border: 1px solid var(--uilo-color-border-subtle);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-canvas);
   font-family: var(--uilo-font-mono);
@@ -822,7 +829,7 @@ const pageShapes: SkeletonShape[] = [
 .page-source__table th,
 .page-source__table td {
   padding: var(--uilo-space-2);
-  border-bottom: 1px solid var(--uilo-color-border-subtle);
+  border-bottom: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
   text-align: left;
 }
 
@@ -842,7 +849,7 @@ const pageShapes: SkeletonShape[] = [
 .page-source__tags,
 .page-source__related {
   padding: var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-subtle);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-surface);
 }
@@ -854,8 +861,8 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-source__profile-avatar {
-  width: 44px;
-  height: 44px;
+  width: var(--uilo-size-44);
+  height: var(--uilo-size-44);
   border-radius: var(--uilo-radius-full);
 }
 
@@ -873,8 +880,8 @@ const pageShapes: SkeletonShape[] = [
   display: flex;
   gap: var(--uilo-space-3);
   padding: var(--uilo-space-2) 0;
-  border-top: 1px solid var(--uilo-color-border-subtle);
-  border-bottom: 1px solid var(--uilo-color-border-subtle);
+  border-top: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
+  border-bottom: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
 }
 
 .page-source__stats div {
@@ -894,7 +901,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__follow {
   padding: var(--uilo-space-1) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-action-primary);
+  border: var(--uilo-size-1) solid var(--uilo-color-action-primary);
   border-radius: var(--uilo-radius-full);
   background: var(--uilo-color-action-primary);
   color: var(--uilo-color-action-primary-fg);
@@ -935,8 +942,8 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-source__related-item img {
-  width: 44px;
-  height: 44px;
+  width: var(--uilo-size-44);
+  height: var(--uilo-size-44);
   border-radius: var(--uilo-radius-sm);
   object-fit: cover;
 }
@@ -979,7 +986,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__cards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--uilo-size-160), 100%), 1fr));
   gap: var(--uilo-space-3);
 }
 
@@ -988,14 +995,14 @@ const pageShapes: SkeletonShape[] = [
   flex-direction: column;
   gap: var(--uilo-space-2);
   padding: var(--uilo-space-2);
-  border: 1px solid var(--uilo-color-border-subtle);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-surface);
 }
 
 .page-source__card img {
   width: 100%;
-  height: 88px;
+  height: calc(88 * var(--uilo-unit));
   border-radius: var(--uilo-radius-sm);
   object-fit: cover;
 }
@@ -1017,8 +1024,8 @@ const pageShapes: SkeletonShape[] = [
 }
 
 .page-source__card-meta img {
-  width: 20px;
-  height: 20px;
+  width: var(--uilo-size-20);
+  height: var(--uilo-size-20);
   border-radius: var(--uilo-radius-full);
 }
 
@@ -1044,9 +1051,9 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__form textarea {
   width: 100%;
-  min-height: 72px;
+  min-height: var(--uilo-size-72);
   padding: var(--uilo-space-2);
-  border: 1px solid var(--uilo-color-border-input);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-input);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-surface);
   color: var(--uilo-color-text-primary);
@@ -1062,7 +1069,7 @@ const pageShapes: SkeletonShape[] = [
 .page-source__form-actions input {
   flex: 1;
   padding: var(--uilo-space-1) var(--uilo-space-2);
-  border: 1px solid var(--uilo-color-border-input);
+  border: var(--uilo-size-1) solid var(--uilo-color-border-input);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-bg-surface);
   font: inherit;
@@ -1070,7 +1077,7 @@ const pageShapes: SkeletonShape[] = [
 
 .page-source__form-actions button {
   padding: var(--uilo-space-1) var(--uilo-space-4);
-  border: 1px solid var(--uilo-color-action-primary);
+  border: var(--uilo-size-1) solid var(--uilo-color-action-primary);
   border-radius: var(--uilo-radius-md);
   background: var(--uilo-color-action-primary);
   color: var(--uilo-color-action-primary-fg);
@@ -1083,12 +1090,12 @@ const pageShapes: SkeletonShape[] = [
   gap: var(--uilo-space-2);
   margin-top: var(--uilo-space-3);
   padding-top: var(--uilo-space-3);
-  border-top: 1px solid var(--uilo-color-border-subtle);
+  border-top: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
 }
 
 .page-source__comment img {
-  width: 28px;
-  height: 28px;
+  width: var(--uilo-size-28);
+  height: var(--uilo-size-28);
   border-radius: var(--uilo-radius-full);
 }
 
@@ -1118,7 +1125,7 @@ const pageShapes: SkeletonShape[] = [
   justify-content: space-between;
   margin-top: var(--uilo-space-8);
   padding-top: var(--uilo-space-3);
-  border-top: 1px solid var(--uilo-color-border-subtle);
+  border-top: var(--uilo-size-1) solid var(--uilo-color-border-subtle);
   color: var(--uilo-color-text-muted);
   font-size: var(--uilo-font-size-12);
 }
@@ -1140,7 +1147,7 @@ const pageShapes: SkeletonShape[] = [
 | `animated?`   | `boolean`          | `true`                  | Whether shimmering.                                                     |
 | `width?`      | `string \| number` | `'100%'`                | Row width; numbers are treated as pixels.                               |
 | `height?`     | `string \| number` | `'var(--uilo-size-12)'` | Row height; numbers are treated as pixels.                              |
-| `shapes?`     | `SkeletonShape[]`  | `undefined`             | Shape list rendered with absolute positioning.                          |
+| `shapes?`     | `SkeletonShape[]`  | `[]`                    | Shape list rendered with absolute positioning.                          |
 | `fullscreen?` | `boolean`          | `true`                  | Whether shape mode uses the viewport height (100vh) and clips overflow. |
 
 ### Type definitions

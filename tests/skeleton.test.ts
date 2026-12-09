@@ -39,7 +39,7 @@ describe('USkeleton', () => {
     expect(wrapper.find('.u-skeleton__shape--circle').attributes('style')).toContain(
       'border-radius: 50%',
     );
-    expect(wrapper.attributes('style')).toContain('height: 100vh');
+    expect(wrapper.attributes('style')).toContain('height: 100dvh');
     expect(wrapper.classes()).toContain('is-fullscreen');
   });
 

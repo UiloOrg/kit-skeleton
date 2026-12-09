@@ -23,7 +23,7 @@ test('skeleton：行、静态、页面与形状模式', async ({ page }, testInf
   const pageSkeleton = page.locator('#page .u-skeleton');
   await expect(pageSkeleton).toHaveClass(/has-shapes/);
   await expect(pageSkeleton).toHaveClass(/is-fullscreen/);
-  await expect(pageSkeleton).toHaveAttribute('style', /height: 100vh/);
+  await expect(pageSkeleton).toHaveAttribute('style', /height: 100dvh/);
   await captureStep(page, testInfo, '03-page');
 
   const shapes = page.locator('#shapes .u-skeleton');

@@ -82,7 +82,7 @@ export interface Props {
    */
   shapes?: SkeletonShape[];
   /**
-   * 形状模式是否按视口高度（100vh）渲染并裁剪超出内容。
+   * 形状模式是否按动态视口高度（100dvh）渲染并裁剪超出内容。
    * @default true
    */
   fullscreen?: boolean;
@@ -91,6 +91,7 @@ export interface Props {
 
 <script setup lang="ts">
 import { useComponentProps } from '@uilo/kit-config';
+import { px } from '@uilo/kit-unit';
 import { computed } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
@@ -98,6 +99,7 @@ const rawProps = withDefaults(defineProps<Props>(), {
   animated: true,
   width: '100%',
   height: 'var(--uilo-size-12)',
+  shapes: () => [],
   fullscreen: true,
 });
 const props = useComponentProps('USkeleton', rawProps);
@@ -108,11 +110,11 @@ const shapesHeight = computed(() =>
   (props.shapes ?? []).reduce((max, shape) => Math.max(max, shape.y + shape.height), 0),
 );
 
-const design = (value: number): string => `calc(${value} * var(--uilo-unit))`;
+const design = (value: number): string => px(value);
 
 const rootStyle = computed(() => {
   if (!hasShapes.value) return undefined;
-  return props.fullscreen ? { height: '100vh' } : { height: design(shapesHeight.value) };
+  return props.fullscreen ? { height: '100dvh' } : { height: design(shapesHeight.value) };
 });
 
 const shapeStyle = (shape: SkeletonShape): Record<string, string> => ({
