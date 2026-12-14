@@ -16,7 +16,7 @@
 - 分类：反馈
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-skeleton](https://github.com/UiloOrg/kit-skeleton)
-- 文档：[uilo.dev/zh-CN/components/skeleton](https://uilo.dev/zh-CN/components/skeleton)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/skeleton](https://uiloorg.github.io/kit/zh-CN/components/skeleton)
 
 ## 安装
 

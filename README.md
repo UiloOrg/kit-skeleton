@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-skeleton/blob/main/READM
 
 Placeholder skeleton while loading. Use the `@uilo/cli-skeleton` CLI plugin to generate shapes from a real page.
 
-- Category：Feedback
-- Since：0.1.0
-- Repository：[UiloOrg/kit-skeleton](https://github.com/UiloOrg/kit-skeleton)
-- Documentation：[uilo.dev/components/skeleton](https://uilo.dev/components/skeleton)
+- Category: Feedback
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-skeleton](https://github.com/UiloOrg/kit-skeleton)
+- Documentation: [uiloorg.github.io/kit/components/skeleton](https://uiloorg.github.io/kit/components/skeleton)
 
 ## Install
 
