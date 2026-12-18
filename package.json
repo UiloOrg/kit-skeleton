@@ -73,22 +73,6 @@
   },
   "packageManager": "pnpm@9.15.0",
   "prettier": "@uilo/config/prettier",
-  "uilo": {
-    "examplesOrder": [
-      "BasicDemo",
-      "FeaturesDemo",
-      "ShapesDemo",
-      "PageDemo"
-    ],
-    "name": "USkeleton",
-    "since": "0.1.0",
-    "readmeBanner": {
-      "light": "./assets/uilo-kit-lockup.svg",
-      "dark": "./assets/uilo-kit-lockup-dark.svg",
-      "alt": "Uilo Kit",
-      "width": 168
-    }
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/UiloOrg/kit-skeleton.git"
