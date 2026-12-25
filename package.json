@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-skeleton",
   "version": "1.0.0",
-  "description": "Uilo base-vue 骨架屏组件",
+  "description": "Skeleton component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
